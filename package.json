@@ -1,0 +1,96 @@
+{
+  "name": "@orizont3d/maplibre-story-scene",
+  "version": "0.1.0",
+  "description": "The optional scene engine for map stories on MapLibre: relief, light and sky by the hour, 3D trees, charts and transitions. Built from the Orizont engine.",
+  "keywords": [
+    "maplibre",
+    "maplibre-gl",
+    "map-stories",
+    "storytelling",
+    "scrollytelling",
+    "3d",
+    "three.js",
+    "relief",
+    "webgl"
+  ],
+  "homepage": "https://github.com/orizont3d/maplibre-story-scene#readme",
+  "bugs": {
+    "url": "https://github.com/orizont3d/maplibre-story-scene/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/orizont3d/maplibre-story-scene.git"
+  },
+  "author": "Alexa Cristina (MapTheClouds)",
+  "license": "Apache-2.0",
+  "type": "module",
+  "sideEffects": [
+    "./dist/scene.js",
+    "./dist/scene.css"
+  ],
+  "types": "./dist/scene.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/scene.d.ts",
+      "import": "./dist/scene.js"
+    },
+    "./scene.css": "./dist/scene.css"
+  },
+  "files": [
+    "dist",
+    "LICENSE",
+    "NOTICE",
+    "THIRD_PARTY.md"
+  ],
+  "peerDependencies": {
+    "maplibre-gl": ">=5 <7"
+  },
+  "scripts": {
+    "build": "node --experimental-strip-types --no-warnings build.mts"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@mapbox/vector-tile": "3.0.0",
+    "@maplibre/maplibre-gl-style-spec": "26.4.4",
+    "@pmndrs/vanilla": "1.25.0",
+    "@react-three/drei": "10.7.7",
+    "@react-three/fiber": "9.8.2",
+    "@react-three/postprocessing": "3.0.4",
+    "3d-tiles-renderer": "0.5.4",
+    "fflate": "0.8.3",
+    "h3-js": "4.1.0",
+    "lucide-react": "1.55.0",
+    "maplibre-contour": "0.1.1",
+    "maplibre-gl": "6.13.0",
+    "mediabunny": "1.61.0",
+    "pbf": "5.1.2",
+    "pmtiles": "4.5.0",
+    "qrcode-generator": "2.0.4",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "satellite.js": "6.0.2",
+    "suncalc": "2.1.1",
+    "three": "0.186.1",
+    "three-stdlib": "2.36.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.13.3",
+    "@types/react": "^19.2.18",
+    "@types/react-dom": "^19.2.7",
+    "@types/three": "0.186.0",
+    "@vitejs/plugin-react": "6.1.2",
+    "ajv": "^8.20.0",
+    "ajv-formats": "^3.0.1",
+    "axe-core": "^4.14.0",
+    "esbuild": "0.28.2",
+    "happy-dom": "21.0.4",
+    "oxlint": "^1.81.0",
+    "playwright": "1.61.0",
+    "typescript": "~6.0.2",
+    "vite": "8.3.4",
+    "vite-node": "3.2.4",
+    "vitest": "^3.2.7"
+  }
+}
