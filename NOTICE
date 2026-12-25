@@ -1,0 +1,8 @@
+maplibre-story-scene
+Copyright 2026 Alexa Cristina (MapTheClouds)
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE). Its build includes the Orizont engine,
+Copyright 2026 Alexa Cristina (MapTheClouds), also under the Apache License,
+Version 2.0; the Orizont NOTICE applies to the built files and is kept with them (dist/NOTICE-ORIZONT).
+
+The build also includes work by others under their own licenses: see THIRD_PARTY.md and the Orizont NOTICE.

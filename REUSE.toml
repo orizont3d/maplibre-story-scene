@@ -1,0 +1,11 @@
+version = 1
+SPDX-PackageName = "@orizont3d/maplibre-story-scene"
+SPDX-PackageSupplier = "Alexa Cristina (MapTheClouds) <alexa@maptheclouds.com>"
+SPDX-PackageDownloadLocation = "https://github.com/orizont3d/maplibre-story-scene"
+
+# Files that cannot carry a comment header (JSON, Markdown, configuration).
+[[annotations]]
+path = ["**/*.md", "**/*.json", "**/*.yml", "**/*.yaml", ".gitignore", "LICENSE", "NOTICE"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Alexa Cristina (MapTheClouds)"
+SPDX-License-Identifier = "Apache-2.0"
