@@ -87,7 +87,7 @@
     "esbuild": "0.28.2",
     "happy-dom": "21.0.4",
     "oxlint": "^1.81.0",
-    "playwright": "1.61.0",
+    "playwright": "1.66.1",
     "typescript": "~6.0.2",
     "vite": "8.3.4",
     "vite-node": "3.2.4",
